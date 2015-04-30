@@ -2,8 +2,8 @@
 
 This release includes a major restructuring of the HIVE vocabulary storage model and upgrade of the Sesame store that will require re-initialization of each vocabulary.
 
-  * LCSH [Synchronization](VocabularySynchronization.md)
-  * Sample [autocomplete](Autocomplete.md) implementation
+  * LCSH [Synchronization](VocabularySynchronizationd)
+  * Sample [autocomplete](Autocomplete) implementation
   * Upgrade to Sesame 2.4 and Tika 0.7
   * Finalized ITIS converter
   * Moved alpha and top-concept indexes to the H2 database
@@ -11,7 +11,7 @@ This release includes a major restructuring of the HIVE vocabulary storage model
 
 ## LCSH Synchronization ##
 
-See the [synchronization](VocabularySynchronization.md) page.
+See the [synchronization](VocabularySynchronization) page.
 
 ## Autocomplete widget ##
 

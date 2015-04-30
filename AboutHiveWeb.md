@@ -70,6 +70,6 @@ The HIVE project is based on the Google Web Toolkit (GWT). Flash was not selecte
 
 
 ## See Also ##
-  * [Installing HIVE Web](InstallingHiveWeb.md)
-  * [How to import vocabularies](ImportingVocabularies.md)
-  * [Developing](DevelopingHIVE.md)
+  * [Installing HIVE Web](InstallingHiveWeb)
+  * [How to import vocabularies](ImportingVocabularies)
+  * [Developing](DevelopingHIVE)

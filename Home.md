@@ -3,9 +3,9 @@
 HIVE is a framework and service for the integration of multiple controlled vocabularies and thesauri using Simple Knowledge Organization (SKOS) format.
 
 HIVE features can be used in three ways:
-  * [HIVE Web](AboutHiveWeb.md): GWT-based web application
-  * [Core API](AboutHiveCore.md): Java SE API for programmatic access
-  * [REST Service](AboutHiveRestService.md): REST-based service for programmatic access
+  * [HIVE Web](AboutHiveWeb): GWT-based web application
+  * [Core API](AboutHiveCore): Java SE API for programmatic access
+  * [REST Service](AboutHiveRestService): REST-based service for programmatic access
 
 HIVE supports the following functions:
   * Conversion of various vocabularies to SKOS

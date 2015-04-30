@@ -23,7 +23,7 @@ To increase the maximum JVM heap size, use the -Xmx option. To limit the proport
 CATALINA_OPTS="-Xmx512m -XX:-UseGCOverheadLimit"
 ```
 
-For KEA++ memory requirements using the in-memory indexer, see the [HIVE memory usage](HIVEMemoryUsage.md) page.
+For KEA++ memory requirements using the in-memory indexer, see the [HIVE memory usage](HIVEMemoryUsage) page.
 
 ## Installing Tomcat ##
 

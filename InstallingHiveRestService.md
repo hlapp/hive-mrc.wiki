@@ -2,7 +2,7 @@
 
 ## Install Tomcat ##
 
-See the Tomcat section of [InstallingHiveWebServices](InstallingHiveWebServices.md) for instructions installing Tomcat 6..
+See the Tomcat section of [InstallingHiveWebServices](InstallingHiveWebServices) for instructions installing Tomcat 6..
 
 ## Install HIVE-RS WAR ##
 
